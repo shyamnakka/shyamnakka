@@ -1,77 +1,43 @@
-# Hi there 👋, I'm Shyam
+<h1 align="center">👋 Hello! I'm Shyam Nakka</h1>
 
-💻 Passionate about Coding, Problem Solving, and Full Stack Development  
-🚀 Currently learning and building projects using modern web technologies  
-📚 Exploring DSA, SQL, React, Backend Development, and Competitive Programming  
+<h3 align="center">Aspiring Full Stack & DevOps Engineer | Building Scalable & Cloud-Native Solutions</h3>
 
----
-
-## 🚀 About Me
-
-- 🌱 Currently learning:
-  - Data Structures & Algorithms
-  - SQL from Scratch to Advanced
-  - HTML, CSS & React
-  - Backend Development
-- 🧠 Practicing LeetCode regularly
-- 💡 Interested in Full Stack Development
-- 🎯 Goal: Become a strong Software Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&size=20&pause=500&color=9969E1&center=true&vCenter=true&width=500&lines=Building+Scalable+Web+Applications;Cloud+%26+DevOps+Enthusiast;Automating+Infrastructure+with+AWS;Solving+Coding+Challenges" alt="Typing SVG" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ My Current Tech Stack
 
-### Languages
-![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus)
-![SQL](https://img.shields.io/badge/SQL-orange?style=for-the-badge&logo=mysql)
-![HTML](https://img.shields.io/badge/HTML5-red?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,postgresql,mysql,aws,docker,git,github,vscode" />
+</div>
 
 ---
 
-### Frameworks & Tools
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
-![VS Code](https://img.shields.io/badge/VS_Code-blue?style=for-the-badge&logo=visualstudiocode)
+## 💡 Competitive Programming & Coding Profiles
 
----
+I prioritize building a strong foundation in problem-solving by engaging with active coding platforms.
 
-## 📈 Coding Platforms
+| Platform | Profile Link |
+| :--- | :--- |
+| **LeetCode** | [![LeetCode Badge](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/shyam_nakka/) |
+| **CodeChef** | [![CodeChef Badge](https://img.shields.io/badge/CodeChef-603E39?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/shyam_nakka) |
+| **GeeksforGeeks** | [![GfG Badge](https://img.shields.io/badge/GeeksforGeeks-2D8D45?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/nakkashwcc3) |
+| **HackerRank** | [![HackerRank Badge](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/nakkashyam205) |
 
-- 🔹 LeetCode: [Add Your Link Here](#)
-- 🔹 CodeChef: [Add Your Link Here](#)
-- 🔹 HackerRank: [Add Your Link Here](#)
-- 🔹 GeeksforGeeks: [Add Your Link Here](#)
-- 🔹 GitHub: [Add Your Link Here](#)
 
----
 
-## 📌 Current Focus
+## 🌐 Let's Connect
 
-- Solving DSA Problems Daily
-- Building Full Stack Projects
-- Improving Problem Solving Skills
-- Learning Advanced SQL Queries
-- Exploring React & Backend Integration
+<p align="center">
+  <a href="https://www.linkedin.com/in/shyam-nakka-589670370/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:nakkashyam205@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  &nbsp;
+</p>
 
----
+<h5 align="center">"Consistency beats talent when talent doesn't work consistently."</h5>
 
-## 📊 GitHub Stats
 
-![Shyam's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-- 📧 Email: yourmail@example.com
-- 💼 LinkedIn: [Add Your Link Here](#)
-
----
-
-⭐ “Consistency beats talent when talent doesn’t work consistently.”
